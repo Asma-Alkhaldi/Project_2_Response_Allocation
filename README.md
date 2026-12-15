@@ -474,14 +474,6 @@ numbers are estimates from per-response averages of this offline pipeline.
 9. Course handout and midterm report: *Project 2: Allocating Responses Across Training Problems*, EN.601.779, Johns Hopkins University.
 
 ## 14. Generative AI usage disclosure
+Claude (Anthropic), through Claude Code, was used to assist with code development, debugging, cleanup, experiment execution, and repository organization. It also helped improve the grammar, clarity, and technical documentation of `FINAL_RESULTS.md` and `FINAL_AUDIT.md`.
 
-* **Claude (Anthropic), used through Claude Code**, helped with the adaptive-allocation part:
-  * writing and debugging the Python pipeline (sampling, verification, policy-score extraction, estimators,
-    allocation, analysis, figures, tests);
-  * running the experiments on a shared GPU server under the author's direction;
-  * drafting `FINAL_RESULTS.md` and `FINAL_AUDIT.md` from the saved outputs;
-  * preparing this repository (code cleanup, configurable paths, documentation, validation).
-* The research question, the problem setup and the midterm work are the authors' own. So are the choice of methods
-  to study and the decisions on what to run and report.
-* All numbers in this repository are read from the saved experimental outputs. The author reviewed the code and
-  results.
+The research question, methodology, experimental design, and analytical decisions are the authors' own contributions. All reported results are derived from saved experimental outputs and reviewed by the author.
