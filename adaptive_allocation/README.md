@@ -65,4 +65,4 @@ byte-for-byte or to numerical equality (see the validation table in the main REA
   so results do not depend on this;
 * thin wrapper scripts (`extract_policy_scores.py`, `run_pilot_cost.py`, `run_history_reuse.py`) were replaced by
   the equivalent `--stage` options;
-* comments and docstrings were shortened, and one unused variable was removed.
+* comments and docstrings were shortened, and one unused local variable was removed.

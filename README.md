@@ -311,6 +311,7 @@ statistically equivalent but not bit-identical numbers.
 | 9.1 `generate_figures.py` vs committed figure data (9 files) | identical |
 | 9.2 synthetic experiment vs committed `synthetic_improved_estimator.csv` | identical |
 | From original cache: `summarize_results.py --md`, `estimator_quality.py`, `audit.py` vs committed outputs | identical |
+| From original cache: `run_llm_experiments.py --stage all` (tune, main, pilot_cost, history, ablation, hetero, cost; 9 min CPU) vs committed raw + summary CSVs | identical (only wall-clock timing columns differ); τ = 2 re-selected |
 | Headline numbers in this README vs `results/adaptive/llm/llm-main-v1_main_B64_summary.csv` and `audit/paired_comparisons.csv` | match |
 | GPU generation / scoring | **not re-run** (expensive; results from the original run are used) |
 

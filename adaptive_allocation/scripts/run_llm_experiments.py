@@ -287,7 +287,8 @@ def stage_hetero(cfg, prompts, hp):
                          ratio_d2_over_pqEQ=d.ref["d2"] / max(d.ref["p"] * (1 - d.ref["p"]) * d.ref["EQ"], 1e-30),
                          mean_out_tokens=d.out_tokens.mean(), trunc_rate=d.truncated.mean(),
                          extraction_fail_rate=d.extraction_failed.mean(),
-                         corr_len_sqnorm=float(np.corrcoef(d.out_tokens, Q)[0, 1])))
+                         corr_len_sqnorm=float(np.corrcoef(d.out_tokens, Q)[0, 1]),
+                         mean_logprob_unused=np.nan))  # kept so the column layout matches the saved results
     df = pd.DataFrame(rows)
     # allocations at B = 64 for every eval batch (pilot methods use the first m = 4 draw)
     alloc_rows = []
@@ -340,7 +341,10 @@ def stage_cost(cfg, prompts):
                              gen_seconds=(pilot + fresh) * gsec, score_seconds=(pilot_bw + fresh) * ssec,
                              total_seconds_per_round=(pilot + fresh) * gsec + (pilot_bw + fresh) * ssec))
     df = pd.DataFrame(rows)
-    # threshold and success_rate only need pilot rewards, so no pilot backward passes
+    df["note"] = ("per-round practical cost from measured per-response averages on eval prompts "
+                  "(gen: fp32 HF, batch 168, amortized; score: one fwd+bwd per response); "
+                  "reward-only methods (threshold, success_rate: the pooled ||s||^2 is a common scale that cancels) "
+                  "need no pilot backward passes")
     df.to_csv(R / "tables" / f"{cfg['run_name']}_cost_per_round.csv", index=False)
     alld = prompts
     tot = dict(prompts=len(alld), responses=int(sum(len(d.r) for d in alld)),
@@ -354,7 +358,7 @@ def stage_cost(cfg, prompts):
                mean_gen_sec_per_response=float(gsec), mean_score_sec_per_response=float(ssec))
     (R / "tables" / f"{cfg['run_name']}_cost_totals.json").write_text(json.dumps(tot, indent=2))
     print(json.dumps(tot, indent=1))
-    print(df.round(1).to_string())
+    print(df.drop(columns="note").round(1).to_string())
     return df, tot
 
 
