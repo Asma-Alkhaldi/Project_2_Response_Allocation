@@ -1,0 +1,13 @@
+{
+  "prompts": 112,
+  "responses": 18816,
+  "generated_tokens": 5269597,
+  "backward_passes": 18816,
+  "generation_gpu_seconds": 8547.440948258154,
+  "scoring_gpu_seconds": 2749.169195099268,
+  "mean_tokens_per_response": 280.0593643707483,
+  "truncation_rate": 0.033056972789115645,
+  "extraction_failure_rate": 0.032153486394557826,
+  "mean_gen_sec_per_response": 0.4438701647145031,
+  "mean_score_sec_per_response": 0.1434654101421262
+}

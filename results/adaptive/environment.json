@@ -1,0 +1,22 @@
+{
+  "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:13:31) [GCC 14.3.0]",
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "transformers": "5.5.0",
+  "numpy": "2.4.4",
+  "cuda_available": true,
+  "nvidia_smi": [
+    "0, NVIDIA RTX A5000, 20513 MiB, 24564 MiB, 98 %",
+    "1, NVIDIA RTX A5000, 20718 MiB, 24564 MiB, 0 %",
+    "2, NVIDIA RTX A5000, 20608 MiB, 24564 MiB, 98 %",
+    "3, NVIDIA RTX A5000, 6969 MiB, 24564 MiB, 15 %",
+    "4, NVIDIA RTX A5000, 5344 MiB, 24564 MiB, 100 %",
+    "5, NVIDIA RTX A5000, 9424 MiB, 24564 MiB, 84 %",
+    "6, NVIDIA RTX A5000, 1173 MiB, 24564 MiB, 0 %",
+    "7, NVIDIA RTX A5000, 4134 MiB, 24564 MiB, 66 %",
+    "8, NVIDIA RTX A5000, 9064 MiB, 24564 MiB, 100 %",
+    "9, NVIDIA RTX A5000, 1308 MiB, 24564 MiB, 25 %"
+  ],
+  "CUDA_VISIBLE_DEVICES": null
+}

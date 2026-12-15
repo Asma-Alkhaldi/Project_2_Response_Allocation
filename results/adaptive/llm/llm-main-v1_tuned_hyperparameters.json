@@ -1,0 +1,7 @@
+{
+  "tau": 2.0,
+  "alpha": 1.0,
+  "beta": 1.0,
+  "selected_on": "dev prompts only (eval-pool U-statistic L of the dev batch), mean ratio over m=1..5",
+  "dev_ratio": 0.9879938325492673
+}

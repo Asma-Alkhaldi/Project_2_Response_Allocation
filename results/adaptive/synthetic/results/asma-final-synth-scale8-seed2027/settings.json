@@ -1,0 +1,53 @@
+{
+  "RUN_NAME": "asma-final-synth-scale8-seed2027",
+  "SEED": 2027,
+  "BASE_P": [
+    0.01,
+    0.25,
+    0.25,
+    0.5
+  ],
+  "SCORE_SCALE": 8.0,
+  "THETA_VALUES": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.5,
+      -0.25
+    ],
+    [
+      -0.5,
+      0.25
+    ]
+  ],
+  "BUDGET": 64,
+  "STATIC_GROUPS": [
+    2,
+    4,
+    8
+  ],
+  "N_FIXED": 16,
+  "MAX_GROUP": 16,
+  "PILOT_N": 4,
+  "THRESHOLD_INTERVAL": [
+    0.2,
+    0.8
+  ],
+  "RESTRICTED_COUNTS": [
+    2,
+    4,
+    8
+  ],
+  "TOTAL_BUDGET": 128,
+  "PILOT_SIZES": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "REPETITIONS": 20000,
+  "PILOT_REPETITIONS": 1000
+}

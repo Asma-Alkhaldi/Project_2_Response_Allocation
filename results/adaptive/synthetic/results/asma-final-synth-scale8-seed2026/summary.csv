@@ -1,0 +1,17 @@
+run_name,experiment,checkpoint,method,count_set,N,fresh_responses,pilot_responses,total_responses,exact_or_mean_conditional_mse,observed_mse,mc_se,mean_gradient_error,repetitions,notes
+asma-final-synth-scale8-seed2026,unequal_fixed_pilot,0,uniform,integers 2..16,16,64,64,128,0.01805293932291667,0.01814982984375,0.0001634250189889914,0.00026175619031542773,20000,common independent pilot; fixed batch and counts
+asma-final-synth-scale8-seed2026,unequal_fixed_pilot,0,threshold,"[2, 4, 8]",16,64,64,128,0.013514264201543898,0.013245166198791365,0.00011695875899351517,0.00187021289075042,20000,common independent pilot; fixed batch and counts
+asma-final-synth-scale8-seed2026,unequal_fixed_pilot,0,oracle_restricted,"[2, 4, 8]",16,64,0,64,0.008269055461309524,0.008202301417233559,7.936068332948542e-05,0.0012916616199072977,20000,oracle information cost not charged; not an implementable cost comparison
+asma-final-synth-scale8-seed2026,unequal_fixed_pilot,0,estimated_integer,integers 2..16,16,64,64,128,0.007649403303571428,0.007680390443381518,7.086969232877694e-05,0.0009172312865790202,20000,common independent pilot; fixed batch and counts
+asma-final-synth-scale8-seed2026,unequal_fixed_pilot,0,oracle_integer,integers 2..16,16,64,0,64,0.0074366521875,0.007438357946180555,6.521649227877553e-05,3.6172307263642195e-05,20000,oracle information cost not charged; not an implementable cost comparison
+asma-final-synth-scale8-seed2026,pilot_total_cost,0,uniform_no_pilot,one common G,16,128,0,128,0.007279628694196428,,0,,0,exact fixed-batch variance
+asma-final-synth-scale8-seed2026,pilot_total_cost,0,threshold,"[2, 4, 8]",16,112,16,128,0.009972956351376489,,0.0,,1000,average exact conditional variance over independent pilots
+asma-final-synth-scale8-seed2026,pilot_total_cost,0,estimated_integer,integers 2..16,16,112,16,128,0.0460156797599136,,2.1953688768572727e-19,,1000,average exact conditional variance over independent pilots
+asma-final-synth-scale8-seed2026,pilot_total_cost,0,threshold,"[2, 4, 8]",16,96,32,128,0.01264376613275902,,6.751473826220384e-05,,1000,average exact conditional variance over independent pilots
+asma-final-synth-scale8-seed2026,pilot_total_cost,0,estimated_integer,integers 2..16,16,96,32,128,0.038225475456052475,,0.0004013694274554973,,1000,average exact conditional variance over independent pilots
+asma-final-synth-scale8-seed2026,pilot_total_cost,0,threshold,"[2, 4, 8]",16,80,48,128,0.025593724309175968,,0.0003029288490959473,,1000,average exact conditional variance over independent pilots
+asma-final-synth-scale8-seed2026,pilot_total_cost,0,estimated_integer,integers 2..16,16,80,48,128,0.028570534882624003,,0.00041566393704233097,,1000,average exact conditional variance over independent pilots
+asma-final-synth-scale8-seed2026,pilot_total_cost,0,threshold,"[2, 4, 8]",16,64,64,128,0.02905477407675828,,0.0003045488802189769,,1000,average exact conditional variance over independent pilots
+asma-final-synth-scale8-seed2026,pilot_total_cost,0,estimated_integer,integers 2..16,16,64,64,128,0.023399874812562105,,0.0003568785262424892,,1000,average exact conditional variance over independent pilots
+asma-final-synth-scale8-seed2026,pilot_total_cost,0,threshold,"[2, 4, 8]",16,48,80,128,0.03471717427920154,,0.00021641516105927737,,1000,average exact conditional variance over independent pilots
+asma-final-synth-scale8-seed2026,pilot_total_cost,0,estimated_integer,integers 2..16,16,48,80,128,0.022716875496230284,,0.00029399121456348445,,1000,average exact conditional variance over independent pilots

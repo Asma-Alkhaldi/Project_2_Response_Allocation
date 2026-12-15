@@ -1,0 +1,190 @@
+{
+  "model_load_s": 52.066441774368286,
+  "model_mem_GB": 6.175644672,
+  "prompt_text": "<|im_start|>system\nPlease reason step by step, and put your final answer within \\boxed{}.<|im_end|>\n<|im_start|>user\nMitch has saved $20000 to finance his boating hobby. A new boat costs $1500 per foot in length. If Mitch needs to keep $500 for a license and registration, and three times that amount for docking fees, how many feet is the longest boat he can buy?<|im_end|>\n<|im_start|>assistant\n",
+  "prompt_tokens": 93,
+  "policy_consistency": {
+    "max_abs_token_logprob_diff": 7.95125961303711e-05,
+    "max_total_variation_x2": 1.76545036083553e-05,
+    "neg_inf_entries_in_processed_scores": 0,
+    "note": "generation processed scores (after all logits processors) vs teacher-forced softmax(logits/T); -inf entries would indicate hidden top-k/top-p truncation"
+  },
+  "generation": {
+    "batch": 64,
+    "seconds": 28.638314797077328,
+    "tokens": 18731,
+    "tok_per_s": 654.0538482352175,
+    "resp_per_s": 2.2347683672550276,
+    "mean_len": 292.671875,
+    "max_len": 420,
+    "truncated": 0,
+    "accuracy": 0.859375,
+    "peak_mem_GB": 9.507254272
+  },
+  "scoring": {
+    "n": 16,
+    "mean_s": 0.1492925327271223,
+    "resp_per_s": 6.6982586585747415,
+    "peak_mem_GB": 8.25213952,
+    "reproducible_max_abs_diff": 2.6702880859375e-05,
+    "sketch_sqnorm_over_exact": [
+      0.9900218499282004,
+      1.0006628370678916,
+      1.003944006653675,
+      1.0048943372995893,
+      1.000458164616048,
+      0.9756157415822104,
+      0.9957771111355025,
+      0.9981711705703287,
+      1.0140072431027685,
+      0.9979943697813045,
+      1.0119656611742025,
+      1.011862862394009,
+      0.9938240331427194,
+      1.0282358427194764,
+      0.9964254207272433,
+      0.9930713895756936
+    ],
+    "exact_sqnorm": [
+      518366.8421431492,
+      358389.57110752416,
+      425318.66535391205,
+      343298.686682868,
+      296021.8732520997,
+      310619.85993433645,
+      722366.7871615875,
+      476542.9532774563,
+      324041.0778473096,
+      486677.407415068,
+      587118.0567635116,
+      743899.2258487466,
+      463968.6424586421,
+      252776.63858962542,
+      649748.264177639,
+      410383.70129072835
+    ],
+    "params_unchanged": true,
+    "param_space": {
+      "subset": "last_block_plus_final_norm",
+      "tensors": [
+        [
+          "model.layers.27.self_attn.q_proj.weight",
+          [
+            1536,
+            1536
+          ],
+          2359296
+        ],
+        [
+          "model.layers.27.self_attn.q_proj.bias",
+          [
+            1536
+          ],
+          1536
+        ],
+        [
+          "model.layers.27.self_attn.k_proj.weight",
+          [
+            256,
+            1536
+          ],
+          393216
+        ],
+        [
+          "model.layers.27.self_attn.k_proj.bias",
+          [
+            256
+          ],
+          256
+        ],
+        [
+          "model.layers.27.self_attn.v_proj.weight",
+          [
+            256,
+            1536
+          ],
+          393216
+        ],
+        [
+          "model.layers.27.self_attn.v_proj.bias",
+          [
+            256
+          ],
+          256
+        ],
+        [
+          "model.layers.27.self_attn.o_proj.weight",
+          [
+            1536,
+            1536
+          ],
+          2359296
+        ],
+        [
+          "model.layers.27.mlp.gate_proj.weight",
+          [
+            8960,
+            1536
+          ],
+          13762560
+        ],
+        [
+          "model.layers.27.mlp.up_proj.weight",
+          [
+            8960,
+            1536
+          ],
+          13762560
+        ],
+        [
+          "model.layers.27.mlp.down_proj.weight",
+          [
+            1536,
+            8960
+          ],
+          13762560
+        ],
+        [
+          "model.layers.27.input_layernorm.weight",
+          [
+            1536
+          ],
+          1536
+        ],
+        [
+          "model.layers.27.post_attention_layernorm.weight",
+          [
+            1536
+          ],
+          1536
+        ],
+        [
+          "model.norm.weight",
+          [
+            1536
+          ],
+          1536
+        ]
+      ],
+      "num_params": 46799360,
+      "sketch": "CountSketch",
+      "sketch_dim": 16384,
+      "sketch_seed": 12345
+    }
+  },
+  "storage_per_response_bytes": 65536,
+  "examples": [
+    {
+      "reward": 1,
+      "text": ":\n\\[\n\\text{Money available for the boat} = \\$20000 - \\$2000 = \\$18000\n\\]\n\nNow, we need to find out how much Mitch can spend on the boat itself. Since the boat costs \\$1500 per foot, we divide the money available by the cost per foot:\n\\[\n\\text{Length of the longest boat} = \\frac{\\$18000}{\\$1500 \\text{ per foot}} = 12 \\text{ feet}\n\\]\n\nTherefore, the longest boat Mitch can buy is \\(\\boxed{12}\\) feet."
+    },
+    {
+      "reward": 1,
+      "text": " - $2000 = $18000.\n\n4. **Determine the cost per foot of the boat:**\n   - The cost of a new boat is $1500 per foot.\n\n5. **Calculate the maximum length of the boat Mitch can buy with the remaining money:**\n   - Maximum length of the boat = Amount Mitch still has / Cost per foot.\n   - Maximum length of the boat = $18000 / $1500 = 12 feet.\n\nTherefore, the longest boat Mitch can buy is \\boxed{12} feet."
+    },
+    {
+      "reward": 1,
+      "text": " on the boat is:\n     \\[\n     20000 - 2000 = 18000 \\text{ dollars}\n     \\]\n\n3. **Calculate the length of the longest boat Mitch can buy:**\n   - Each foot of the boat costs $1500.\n   - Mitch can spend $18000 on the boat.\n   - Therefore, the length of the longest boat Mitch can buy is:\n     \\[\n     \\frac{18000}{1500} = 12 \\text{ feet}\n     \\]\n\nThus, the longest boat Mitch can buy is \\boxed{12} feet."
+    }
+  ]
+}

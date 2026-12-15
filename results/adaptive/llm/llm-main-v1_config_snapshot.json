@@ -1,0 +1,45 @@
+{
+  "run_name": "llm-main-v1",
+  "model_path": "Qwen2.5-1.5B-Instruct",
+  "dataset_path": "gsm8k/main/train-00000-of-00001.parquet",
+  "dataset_split": "train",
+  "prompt_selection_seed": 2026,
+  "n_dev_prompts": 16,
+  "n_eval_prompts": 96,
+  "batch_size_N": 16,
+  "pools": {
+    "pilot": 40,
+    "reference": 64,
+    "eval": 64
+  },
+  "generation_seed": 2026,
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 1.0,
+    "top_k": 0,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 512,
+    "do_sample": true
+  },
+  "dtype": "float32",
+  "system_prompt": "Please reason step by step, and put your final answer within \\boxed{}.",
+  "gen_batch_size": 168,
+  "grad_subset": "last_block_plus_final_norm",
+  "sketch_dim": 16384,
+  "sketch_seed": 12345,
+  "analysis_seeds": [
+    2026,
+    2027
+  ],
+  "min_count": 2,
+  "max_count": 16,
+  "total_budget_C": 128,
+  "pilot_sizes": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "_config_path": "configs/main_experiment.yaml"
+}

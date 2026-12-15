@@ -1,0 +1,42 @@
+[
+  {
+    "prompt_id": "q001",
+    "a": [
+      1.0,
+      0.0
+    ],
+    "offset": -4.59511985013459,
+    "reference_p": 0.01,
+    "split": "finite_model"
+  },
+  {
+    "prompt_id": "q002",
+    "a": [
+      1.0,
+      0.0
+    ],
+    "offset": -1.0986122886681096,
+    "reference_p": 0.25,
+    "split": "finite_model"
+  },
+  {
+    "prompt_id": "q003",
+    "a": [
+      4.0,
+      0.0
+    ],
+    "offset": -1.0986122886681096,
+    "reference_p": 0.25,
+    "split": "finite_model"
+  },
+  {
+    "prompt_id": "q004",
+    "a": [
+      0.0,
+      1.0
+    ],
+    "offset": 0.0,
+    "reference_p": 0.5,
+    "split": "finite_model"
+  }
+]

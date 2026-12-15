@@ -1,0 +1,84 @@
+{
+  "heterogeneity": {
+    "n_prompts": 96,
+    "p_mean": 0.8050130208333334,
+    "p_sd": 0.25809249316096283,
+    "frac_p_ge_0_95": 0.4166666666666667,
+    "frac_p_le_0_05": 0.03125,
+    "frac_p_in_0_2_0_8": 0.28125,
+    "EQ_cv": 0.30766301979377425,
+    "EQ_min": 145022.00400187442,
+    "EQ_max": 547939.365084168,
+    "corr_p_EQ": -0.6716894747591569,
+    "EQ_success_over_failure_median": 0.8922371174868311,
+    "psi_cv": 1.0501630417058612,
+    "kappa_cv": 1.0577810000083203,
+    "psi_over_kappa_median": 1.0210984200927449,
+    "d2_over_pqEQ_median_abs": 0.0171024621770512,
+    "R2_w_on_pq": 0.8984106746491451,
+    "R2_w_on_pqEQ": 0.9949837787509126,
+    "corr_len_sqnorm_median": 0.2645997945138942,
+    "n_same_p_pairs": 146,
+    "max_w_ratio_same_p": 3.024679744471287,
+    "median_w_ratio_same_p": 1.3061615727583964
+  },
+  "unbiasedness_eval_vs_ref": [
+    {
+      "batch": 0,
+      "sq_diff": 83.55727931651128,
+      "expected_if_unbiased": 90.16449768675864,
+      "g_ref_sqnorm": 46.49576315721617
+    },
+    {
+      "batch": 1,
+      "sq_diff": 63.59654535805805,
+      "expected_if_unbiased": 60.56239167933531,
+      "g_ref_sqnorm": 42.15733418233656
+    },
+    {
+      "batch": 2,
+      "sq_diff": 78.09736353063968,
+      "expected_if_unbiased": 87.1991587865804,
+      "g_ref_sqnorm": 47.308918136804074
+    },
+    {
+      "batch": 3,
+      "sq_diff": 73.27496823387273,
+      "expected_if_unbiased": 78.87270012623323,
+      "g_ref_sqnorm": 46.425294843048995
+    },
+    {
+      "batch": 4,
+      "sq_diff": 43.199028922894584,
+      "expected_if_unbiased": 42.40191960122997,
+      "g_ref_sqnorm": 24.56881859553731
+    },
+    {
+      "batch": 5,
+      "sq_diff": 45.75635533651818,
+      "expected_if_unbiased": 44.42796173224709,
+      "g_ref_sqnorm": 29.372448044259112
+    }
+  ],
+  "ranking_agreement": {
+    "mean_spearman": 0.9441283152923118,
+    "per_batch": [
+      0.983,
+      0.97,
+      0.981,
+      0.984,
+      0.974,
+      0.772
+    ]
+  },
+  "formula_vs_direct": {
+    "direct_over_formula_mean": 1.0002527079408323,
+    "direct_over_formula_range": [
+      0.9868039910828603,
+      1.012544191518104
+    ],
+    "vec_over_formula_mean": 1.012566346122055,
+    "mse_over_formula_mean": 1.0098057377240797,
+    "g_ref_sqnorm_median": 44.29131451269278
+  }
+}
