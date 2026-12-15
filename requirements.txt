@@ -1,0 +1,18 @@
+# Exact versions used for the reported runs:
+#   Python 3.13.12, CUDA 13.0 (driver), torch 2.11.0+cu130, 2x NVIDIA RTX A5000 (24 GB)
+# Install the torch wheel that matches your CUDA first if needed, e.g.
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu130
+# GPU packages are only needed for response generation / policy-score extraction;
+# every analysis step after that runs on CPU.
+torch==2.11.0
+transformers==5.5.0
+tokenizers==0.22.2
+safetensors==0.7.0
+huggingface_hub==1.9.2
+numpy==2.4.4
+pandas==3.0.2
+pyarrow==26.0.1
+scipy==1.18.1
+matplotlib==3.11.2
+pyyaml==6.0.3
+pytest==9.2.0

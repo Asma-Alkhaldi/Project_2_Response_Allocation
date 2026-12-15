@@ -1,0 +1,43 @@
+# Model weights and downloaded data (get them with adaptive_allocation/scripts/download_assets.py)
+Qwen2.5-1.5B-Instruct/
+gsm8k/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Large generated artifacts (policy-score sketches are ~1.2 GB; see README "Cached artifacts")
+adaptive_allocation/cache/
+/cache/
+*.npz
+!results/adaptive/synthetic/results/**/*.npz
+
+# Run logs (a curated subset is kept in results/adaptive/logs/)
+adaptive_allocation/logs/
+/logs/
+
+# Python / environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+
+# Secrets and local settings
+.env
+.env.*
+*.key
+*.pem
+.huggingface/
+.cache/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
