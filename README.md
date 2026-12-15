@@ -209,6 +209,13 @@ cd adaptive_allocation
 python scripts/download_assets.py      # -> adaptive_allocation/Qwen2.5-1.5B-Instruct/ and adaptive_allocation/gsm8k/
 ```
 
+Sources (public, no login needed):
+
+* Dataset: GSM8K, <https://huggingface.co/datasets/openai/gsm8k>. Only `main/train-00000-of-00001.parquet` is used.
+* Model: Qwen2.5-1.5B-Instruct, <https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct>.
+
+The data and model files are not stored in this repository.
+
 If they are stored elsewhere, set `model_path` / `dataset_path` in `configs/main_experiment.yaml`.
 Absolute paths are used as given; relative paths are resolved against `adaptive_allocation/`.
 
