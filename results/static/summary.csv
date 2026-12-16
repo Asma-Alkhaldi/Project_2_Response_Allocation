@@ -1,0 +1,28 @@
+run_name,experiment,checkpoint,method,count_set,N,fresh_responses,pilot_responses,total_responses,exact_or_mean_conditional_mse,observed_mse,mc_se,mean_gradient_error,repetitions,notes
+lakshanya-static-seed-2027-3,static,0,uniform_G2,one common G,32,64,0,64,0.011591275859375,0.0115763364453125,0.0001117590597015839,0.000456747374445102,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,static,0,uniform_G4,one common G,16,64,0,64,0.011435557604166667,0.011544498172743053,0.00011020247206470222,0.0010685180491687774,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,static,0,uniform_G8,one common G,8,64,0,64,0.017019248415178573,0.017124472704878827,0.0001635328317891296,2.9586209456240524e-05,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,static,1,uniform_G2,one common G,32,64,0,64,0.01241480749026817,0.012206631512080358,0.00011800291659595154,0.0013835214885446051,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,static,1,uniform_G4,one common G,16,64,0,64,0.012127315920127094,0.012060319054650234,0.00011336505454840148,0.0007528701794569682,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,static,1,uniform_G8,one common G,8,64,0,64,0.018589126341207823,0.01834604912808415,0.000171606653894523,0.0012682347343554216,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,static,2,uniform_G2,one common G,32,64,0,64,0.003805477928601571,0.0038153122976832643,3.7356256582515494e-05,7.733398084106172e-05,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,static,2,uniform_G4,one common G,16,64,0,64,0.0037779624496613786,0.00380429123004022,3.443022623790758e-05,0.0003701219623276707,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,static,2,uniform_G8,one common G,8,64,0,64,0.004682586748300028,0.004692631663707162,4.055275898500332e-05,0.0002701467681804569,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,static,3,uniform_G2,one common G,32,64,0,64,0.0010245080788145564,0.00102084300818672,9.047387464304398e-06,0.000245896018184886,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,static,3,uniform_G4,one common G,16,64,0,64,0.00106601559954695,0.0010620869260770562,9.078388850134883e-06,0.0003278084371031396,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,static,3,uniform_G8,one common G,8,64,0,64,0.001722315110251767,0.0017401114780608686,1.5721105222441956e-05,0.0002840839868395649,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,static,4,uniform_G2,one common G,32,64,0,64,0.004579273906886051,0.004627578995560617,4.390602721285097e-05,0.0004844734819958143,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,static,4,uniform_G4,one common G,16,64,0,64,0.004448494153852999,0.00444271622910767,4.03324897786405e-05,0.0003899354965071726,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,static,4,uniform_G8,one common G,8,64,0,64,0.0056545705966808656,0.005665028654764718,5.031687734294481e-05,0.00038410404263263014,20000,iid prompts with replacement
+lakshanya-static-seed-2027-3,unequal_fixed_pilot,0,uniform,integers 2..16,16,64,64,128,0.004869345572916667,0.004852625564236111,4.276554450353431e-05,0.0007005033106534922,20000,common independent pilot; fixed batch and counts
+lakshanya-static-seed-2027-3,unequal_fixed_pilot,0,threshold,"[2, 4, 8]",16,64,64,128,0.006614385109281995,0.006582431846112794,5.1717956762997373e-05,0.0003482202123091264,20000,common independent pilot; fixed batch and counts
+lakshanya-static-seed-2027-3,unequal_fixed_pilot,0,oracle_restricted,"[2, 4, 8]",16,64,0,64,0.002932838943452381,0.002938423117160926,2.6986017412474083e-05,0.0003123621547050913,20000,oracle information cost not charged; not an implementable cost comparison
+lakshanya-static-seed-2027-3,unequal_fixed_pilot,0,estimated_integer,integers 2..16,16,64,64,128,0.005719529791666667,0.005724387536844137,4.073077436839093e-05,0.0005821240161865299,20000,common independent pilot; fixed batch and counts
+lakshanya-static-seed-2027-3,unequal_fixed_pilot,0,oracle_integer,integers 2..16,16,64,0,64,0.0026073181101190475,0.0026112396054776073,2.2890341229693498e-05,0.00045563792818238073,20000,oracle information cost not charged; not an implementable cost comparison
+lakshanya-static-seed-2027-3,pilot_total_cost,0,uniform_no_pilot,one common G,16,128,0,128,0.0019434121763392859,,0,,0,exact fixed-batch variance
+lakshanya-static-seed-2027-3,pilot_total_cost,0,threshold,"[2, 4, 8]",16,96,32,128,0.0033850301367717634,,1.7821799630034673e-05,,1000,average exact conditional variance over independent pilots
+lakshanya-static-seed-2027-3,pilot_total_cost,0,estimated_integer,integers 2..16,16,96,32,128,0.010320802259599065,,9.609394722396168e-05,,1000,average exact conditional variance over independent pilots
+lakshanya-static-seed-2027-3,pilot_total_cost,0,threshold,"[2, 4, 8]",16,64,64,128,0.007962035222178664,,8.101888627737681e-05,,1000,average exact conditional variance over independent pilots
+lakshanya-static-seed-2027-3,pilot_total_cost,0,estimated_integer,integers 2..16,16,64,64,128,0.006696971937039667,,9.123914916545254e-05,,1000,average exact conditional variance over independent pilots
+lakshanya-static-seed-2027-3,pilot_total_cost,0,threshold,"[2, 4, 8]",16,32,96,128,0.016616339687500002,,1.0976844384286364e-19,,1000,average exact conditional variance over independent pilots
+lakshanya-static-seed-2027-3,pilot_total_cost,0,estimated_integer,integers 2..16,16,32,96,128,0.016616339687500002,,1.0976844384286364e-19,,1000,average exact conditional variance over independent pilots

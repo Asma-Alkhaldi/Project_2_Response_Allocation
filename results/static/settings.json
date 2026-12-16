@@ -1,0 +1,59 @@
+{
+  "RUN_NAME": "lakshanya-static-seed-2027-3",
+  "SEED": 2027,
+  "BASE_P": [
+    0.01,
+    0.25,
+    0.25,
+    0.5
+  ],
+  "SCORE_SCALE": 4.0,
+  "THETA_VALUES": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.5,
+      -0.25
+    ],
+    [
+      -0.5,
+      0.25
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ]
+  ],
+  "BUDGET": 64,
+  "STATIC_GROUPS": [
+    2,
+    4,
+    8
+  ],
+  "N_FIXED": 16,
+  "MAX_GROUP": 16,
+  "PILOT_N": 4,
+  "THRESHOLD_INTERVAL": [
+    0.2,
+    0.8
+  ],
+  "RESTRICTED_COUNTS": [
+    2,
+    4,
+    8
+  ],
+  "TOTAL_BUDGET": 128,
+  "PILOT_SIZES": [
+    2,
+    4,
+    6
+  ],
+  "REPETITIONS": 20000,
+  "PILOT_REPETITIONS": 1000
+}

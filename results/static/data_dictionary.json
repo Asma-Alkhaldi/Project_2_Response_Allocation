@@ -1,0 +1,11 @@
+{
+  "summary.csv": "One row per comparison. observed_mse is blank for analytic conditional-variance averaging; mc_se then concerns the pilot average. Oracle response totals exclude unknown information cost.",
+  "moments.csv": "Exact prompt probabilities, gradient components, psi, kappa, and population V/Psi/K at each parameter setting.",
+  "counts.csv": "Fixed-batch counts per occurrence and the one independent pilot used for the conditional comparison.",
+  "cost_ledger.csv": "Pilot and fresh response budgets; fresh_score_terms counts terms in the estimator, not function calls. Pilot score evaluations are zero because coefficients are analytically known. No model backward passes are performed.",
+  "exact_checks.csv": "Sequence enumeration discrepancies for the pair identity, mean and variance.",
+  "static_*.npz": "Prompt registry indices, success counts, gradient vectors and squared errors from fresh static repetitions.",
+  "unequal_*.npz": "Assigned counts, pilot successes, fresh successes, gradients, squared errors and fixed-batch target.",
+  "pilot_cost_*.npz": "Repeated pilot counts, assigned counts and exact conditional MSEs; no fresh responses are generated in this section.",
+  "split": "All prompt types have the finite_model split. There is no training/test data split in this synthetic identity check."
+}
