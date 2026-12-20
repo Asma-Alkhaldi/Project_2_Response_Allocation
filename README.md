@@ -133,8 +133,9 @@ Project_2_Response_Allocation/
 ├── README.md                     this file
 ├── requirements.txt              pinned dependencies (versions used for the reported runs)
 ├── .gitignore
-├── static_allocation/
-│   └── README.md                 placeholder for Lakshanya's static-allocation code
+├── static_allocation/            Lakshanya's static-allocation code
+│   ├── README.md                 notes for the static-allocation experiments
+│   └── 01_static_response_allocation.ipynb   static response-allocation notebook
 ├── adaptive_allocation/          self-contained code root for the adaptive experiments
 │   ├── README.md                 script-by-script documentation
 │   ├── run_experiments.sh        full pipeline (GPU generation + CPU analysis)
@@ -159,7 +160,19 @@ Project_2_Response_Allocation/
 │   │   ├── responses/            all 18,816 generated responses + rewards (compressed JSON, 4.8 MB)
 │   │   ├── logs/                 execution log and final analysis logs
 │   │   └── environment.json      Python / torch / CUDA / GPU versions
-│   └── static/                   reserved for Lakshanya's results
+│   └── static/                   Lakshanya's static-allocation results
+│       ├── README.md             results documentation
+│       ├── summary.csv           headline summary table
+│       ├── static_t{0–4}_G{2,4,8}.npz   static runs: 5 settings × group sizes G = 2, 4, 8 (15 files)
+│       ├── unequal_*.npz         unequal-allocation runs: uniform, threshold, estimated_integer,
+│       │                         oracle_integer, oracle_restricted
+│       ├── pilot_cost_m{2,4,6}.npz      pilot-cost runs (m = 2, 4, 6)
+│       ├── counts.csv, moments.csv, exact_checks.csv, cost_ledger.csv
+│       ├── revision_8v16.csv / .png, revision_budget_sweep.csv / .png, revision_prompt_sets.csv
+│       ├── allocation_comparisons.png / .pdf   main comparison figure
+│       ├── prompt_registry.json, fixed_batch.json, data_dictionary.json
+│       ├── settings.json, runtime.json, environment.json   run config and environment
+│       └── results (10).zip      archive of the above
 └── figures/
     └── adaptive/                 fig1–fig9 (PNG + PDF + the CSV behind each figure)
 ```
